@@ -1,0 +1,5 @@
+# STM32CubeIDE build output (regenerated on every build)
+Debug/
+Release/
+# IDE workspace metadata
+.metadata/
